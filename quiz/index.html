@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz: Prevenção de Riscos Elétricos</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Tela de Início -->
+        <div id="start-screen" class="screen active">
+            <div class="card">
+                <div class="icon-container">
+                    <div class="icon">⚡</div>
+                </div>
+                <h1>Quiz: Prevenção de Riscos Elétricos</h1>
+                <p class="subtitle">no Canteiro de Obras</p>
+                
+                <div class="instructions">
+                    <h2>Instruções:</h2>
+                    <ul>
+                        <li>Responda as 5 perguntas selecionando a alternativa correta</li>
+                        <li>Após cada resposta, você verá a explicação</li>
+                        <li>Ao final, você receberá sua pontuação e avaliação</li>
+                    </ul>
+                </div>
+                
+                <div class="button-group">
+                    <button class="btn btn-primary" onclick="startQuiz()">Começar Quiz</button>
+                    <button class="btn btn-outline" onclick="goToMenu()">Voltar ao Menu</button>
+                </div>
+                
+                <p class="reminder">
+                    Lembre-se: Na dúvida, NÃO FAÇA. Pergunte sempre. A segurança é responsabilidade de TODOS!
+                </p>
+            </div>
+        </div>
+
+        <!-- Tela de Pergunta -->
+        <div id="question-screen" class="screen">
+            <div class="card">
+                <div class="progress-bar">
+                    <div class="progress-info">
+                        <span>Pergunta <span id="question-number">1</span> de <span id="total-questions">5</span></span>
+                        <span id="progress-percent">0%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <h2 id="question-text"></h2>
+                </div>
+
+                <div class="options-container" id="options-container">
+                    <!-- Opções serão inseridas aqui -->
+                </div>
+
+                <div id="explanation-container" class="explanation-container hidden">
+                    <div class="explanation" id="explanation">
+                        <!-- Explicação será inserida aqui -->
+                    </div>
+                    <button class="btn btn-primary" id="next-btn" onclick="nextQuestion()">Próxima Pergunta</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tela de Resultados -->
+        <div id="results-screen" class="screen">
+            <div class="card">
+                <div class="trophy-container">
+                    <div class="trophy" id="trophy">🏆</div>
+                </div>
+
+                <h1>Quiz Finalizado!</h1>
+                
+                <div class="score-container">
+                    <div class="score" id="score-display">0/5</div>
+                    <div class="percentage" id="percentage">0% de acertos</div>
+                </div>
+
+                <div class="evaluation" id="evaluation">
+                    <!-- Avaliação será inserida aqui -->
+                </div>
+
+                <div class="score-breakdown">
+                    <div class="breakdown-item">
+                        <span class="icon">✓</span>
+                        <span id="correct-count">0 Corretas</span>
+                    </div>
+                    <div class="breakdown-item">
+                        <span class="icon">✗</span>
+                        <span id="incorrect-count">0 Incorretas</span>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-primary" onclick="restartQuiz()">
+                        🔄 Refazer Quiz
+                    </button>
+                    <button class="btn btn-outline" onclick="goToMenu()">Voltar ao Menu</button>
+                </div>
+
+                <div class="reminder">
+                    <p>Lembre-se: Na dúvida, NÃO FAÇA. Pergunte sempre. A segurança é responsabilidade de TODOS!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
+

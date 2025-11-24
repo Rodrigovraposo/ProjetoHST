@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança Elétrica - Jogo Educativo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container"></div>
+    
+    <!-- HUD -->
+    <div id="hud">
+        <div id="score">Riscos corrigidos: 0 / 4</div>
+        <div id="controls-hint" class="hidden">WASD: Mover | Mouse: Olhar | ESPAÇO: Interagir</div>
+    </div>
+    
+    <!-- Mensagem de interação -->
+    <div id="interaction-message" class="hidden">Pressione ESPAÇO para analisar</div>
+    
+    <!-- Painel de escolhas -->
+    <div id="choice-panel" class="hidden">
+        <div class="choice-title">Análise do Problema</div>
+        <div id="problem-description" class="problem-description"></div>
+        <div class="choice-subtitle">Escolha a ação correta:</div>
+        <button class="choice-btn" id="choice1"></button>
+        <button class="choice-btn" id="choice2"></button>
+        <div class="close-hint">Pressione ESC para cancelar</div>
+    </div>
+    
+    <!-- Mensagem de feedback -->
+    <div id="feedback-message" class="hidden"></div>
+    
+    <!-- Tela final -->
+    <div id="final-screen" class="hidden">
+        <div class="final-content">
+            <h1>Parabéns!</h1>
+            <p>Você corrigiu todos os riscos elétricos da casa.</p>
+            <p class="highlight">Segurança em primeiro lugar!</p>
+            <div class="final-buttons">
+                <button id="play-again-btn" class="final-btn final-btn-play-again">Jogar Novamente</button>
+                <a href="../index.html" class="final-btn final-btn-menu">Menu</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
+

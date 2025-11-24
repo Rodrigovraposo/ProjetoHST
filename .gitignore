@@ -1,0 +1,70 @@
+# Excluir arquivos do quiz-mastermind antigo (React) - não precisamos mais
+quiz/quiz-mastermind/
+src/
+dist/
+node_modules/
+package.json
+package-lock.json
+bun.lockb
+components.json
+eslint.config.js
+postcss.config.js
+tailwind.config.ts
+tsconfig*.json
+vite.config.ts
+public/
+
+# Dependencies
+**/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+*.tsbuildinfo
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Arquivos do sistema
+*.bak
+*.backup
+*~
+
+# MANTER APENAS OS ARQUIVOS DO PROJETO HST:
+# ✓ index.html (menu principal)
+# ✓ styles.css
+# ✓ game/ (jogo 3D completo)
+# ✓ quiz/index.html, quiz.js, quiz.css (quiz HTML puro)
+# ✓ Prevenção_Riscos_Eletricos_Teoria.pdf
+# ✓ README.md
+# ✓ DEPLOY.md
+# ✓ .github/ (workflow de deploy)
+# ✓ .nojekyll
+# ✓ .gitignore
+# ✓ .gitattributes
